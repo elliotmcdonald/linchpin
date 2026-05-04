@@ -1,0 +1,14 @@
+{
+  "user": "elliot",
+  "block": "V7 Projecting",
+  "goal": "Send a hard project. Focus: max strength, limit bouldering, finger strength, recovery.",
+  "week": [
+    { "day": "mon", "name": "Limit Bouldering", "type": "Climbing", "intensity": "High", "duration_min": 90, "focus": "Max effort attempts on hard problems.", "warmup": ["15 min easy traversing, V0–V2", "Activation: 4 problems V3–V4 with perfect movement"], "main": ["60 min on V6–V7+ problems", "5 min rest between attempts", "Quality over quantity — stop if power drops"], "cooldown": ["Easy stretching, forearm focus"] },
+    { "day": "tue", "name": "Mobility & Antagonists", "type": "Recovery", "intensity": "Low", "duration_min": 30, "focus": "Prepare body for Wednesday's session.", "warmup": ["Shoulder CARs", "Thoracic rotation"], "main": ["Band pull-aparts: 3×15", "Push-ups: 3×12", "Wrist & finger extensor work", "Rice bucket: 2 min"], "cooldown": ["Hip mobility flow"] },
+    { "day": "wed", "name": "Hangboard + Volume", "type": "Climbing", "intensity": "Med-High", "duration_min": 75, "focus": "Finger strength then movement volume.", "warmup": ["10 min easy climbing", "Finger pulses on jug"], "main": ["Hangboard: 6×10s max hangs on 20mm edge, 3 min rest", "Volume: 20–30 problems V3–V5, focus on flow"], "cooldown": ["Forearm stretching", "Antagonist band work"] },
+    { "day": "thu", "name": "Full Rest", "type": "Rest", "intensity": "None", "duration_min": 0, "focus": "Complete recovery before project day.", "warmup": [], "main": ["No training. Walk if you want. Eat well. Sleep."], "cooldown": [] },
+    { "day": "fri", "name": "Project Day", "type": "Climbing", "intensity": "Maximum", "duration_min": 150, "focus": "All-in on the project. Try-hard only.", "warmup": ["25 min progressive warm-up", "Build to V4 cleanly"], "main": ["Project attempts: full rest (5–10 min) between", "2–3 problems max", "Track which moves still feel hard"], "cooldown": ["2–3 easy V2 cooldown problems", "Long stretch"] },
+    { "day": "sat", "name": "Conditioning", "type": "Conditioning", "intensity": "Medium", "duration_min": 45, "focus": "General strength and core.", "warmup": ["5 min mobility flow"], "main": ["Hollow holds: 3×30s", "Leg raises: 3×10", "Side planks: 3×30s each", "Weighted pull-ups: 3×5", "Dips: 3×8", "Reverse wrist curls: 3×12"], "cooldown": ["Stretch shoulders, lats"] },
+    { "day": "sun", "name": "Yoga & Mobility", "type": "Recovery", "intensity": "Low", "duration_min": 45, "focus": "Open hips, shoulders, spine.", "warmup": [], "main": ["Yoga flow focused on hips, shoulders, spine", "Foam rolling: forearms, lats, glutes"], "cooldown": [] }
+  ]
+}

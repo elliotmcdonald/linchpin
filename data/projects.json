@@ -1,0 +1,10 @@
+{
+  "elliot": [
+    { "id": "p1", "name": "The Crucible", "grade": "V7", "location": "Sharma — Cave", "status": "working", "sessions": 4, "notes": "Crux is the dyno off the undercling. Footwork on the kneebar is dialled now." },
+    { "id": "p2", "name": "Slot Machine", "grade": "V6", "location": "Sharma — Comp Wall", "status": "sent", "sessions": 3, "sent_date": "2026-04-12", "notes": "Got it on the second go after rest day." }
+  ],
+  "kayla": [
+    { "id": "p3", "name": "Honey Trap", "grade": "V3", "location": "Climbat — Slab", "status": "working", "sessions": 2, "notes": "Trust the foot. The crimp is better than it looks." },
+    { "id": "p4", "name": "Blue Heron", "grade": "V4", "location": "Sharma — Roof", "status": "working", "sessions": 1, "notes": "Heel hook on the pinch — try drop knee instead." }
+  ]
+}

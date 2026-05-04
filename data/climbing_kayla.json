@@ -1,0 +1,14 @@
+{
+  "user": "kayla",
+  "block": "V3 Progression",
+  "goal": "Build base strength, refine technique, climb V4 confidently.",
+  "week": [
+    { "day": "mon", "name": "Technique & Volume", "type": "Climbing", "intensity": "Medium", "duration_min": 75, "focus": "Quiet feet, body position, repetition.", "warmup": ["15 min on V0–V1, focus on quiet feet"], "main": ["Drills: silent feet, straight arms, hip turns", "15–20 problems V1–V3, repeat for cleanliness", "Pick 1 V3–V4 to work moves on"], "cooldown": ["Gentle stretching"] },
+    { "day": "tue", "name": "Strength Foundation", "type": "Conditioning", "intensity": "Medium", "duration_min": 40, "focus": "Base strength for climbing harder.", "warmup": ["5 min mobility"], "main": ["Pull-ups (assisted if needed): 4×5", "Push-ups: 3×10", "Rows: 3×10", "Hollow holds: 3×20s", "Plank: 3×30s", "Goblet squats: 3×10"], "cooldown": ["Stretch chest, shoulders"] },
+    { "day": "wed", "name": "Movement Skills", "type": "Climbing", "intensity": "Medium", "duration_min": 75, "focus": "One technique per session — heel hooks, drop knees, flagging, dynos (rotate weekly).", "warmup": ["10 min easy traversing"], "main": ["Skill focus this week (rotate)", "12–15 problems applying the skill", "Try 1–2 problems at limit (V3–V4)"], "cooldown": ["Shoulder & hip stretches"] },
+    { "day": "thu", "name": "Full Rest", "type": "Rest", "intensity": "None", "duration_min": 0, "focus": "Recovery.", "warmup": [], "main": ["Full rest day. Light walk if you want."], "cooldown": [] },
+    { "day": "fri", "name": "Mileage Day", "type": "Climbing", "intensity": "Low-Med", "duration_min": 90, "focus": "Volume and endurance — get pumped, stay smooth.", "warmup": ["10 min easy"], "main": ["25–30 problems V0–V2, no rest beyond shake-out", "Smooth, efficient movement, breathing", "Finish: 3–4 V2–V3 with full rest"], "cooldown": ["Forearm stretch"] },
+    { "day": "sat", "name": "Mobility & Core", "type": "Recovery", "intensity": "Low", "duration_min": 30, "focus": "Hips, shoulders, midline.", "warmup": ["Shoulder CARs", "Thoracic rotation"], "main": ["Hip openers: 90/90, pigeon", "Dead bugs: 3×10", "Side planks: 3×20s each", "Leg raises: 3×10", "Light band work for shoulders"], "cooldown": [] },
+    { "day": "sun", "name": "Yoga & Recovery", "type": "Recovery", "intensity": "Low", "duration_min": 45, "focus": "Whole body recovery.", "warmup": [], "main": ["Yoga flow (whole body)", "Foam rolling", "Long stretching for forearms, hips"], "cooldown": [] }
+  ]
+}

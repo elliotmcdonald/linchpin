@@ -1,0 +1,56 @@
+{
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Mediterranean Lean",
+      "days": {
+        "mon": { "breakfast": "menemen", "lunch": "chicken-souvlaki-bowl", "dinner": "miso-salmon" },
+        "tue": { "breakfast": "greek-yogurt-bowl", "lunch": "soba-noodle-salad", "dinner": "adana-kebab" },
+        "wed": { "breakfast": "tamago-kake-gohan", "lunch": "lentil-kofte", "dinner": "imam-bayildi" },
+        "thu": { "breakfast": "halloumi-tomato-toast", "lunch": "chicken-teriyaki-bento", "dinner": "sea-bass-lemon" },
+        "fri": { "breakfast": "miso-oats", "lunch": "fattoush-halloumi", "dinner": "yakitori" },
+        "sat": { "breakfast": "simit-sandwich", "lunch": "tuna-onigirazu", "dinner": "chicken-shawarma" },
+        "sun": { "breakfast": "onsen-tamago-rice", "lunch": "tabbouleh-chicken", "dinner": "saksuka" }
+      }
+    },
+    {
+      "week": 2,
+      "title": "Climbing Heavy",
+      "days": {
+        "mon": { "breakfast": "menemen", "lunch": "salmon-donburi", "dinner": "tonkatsu" },
+        "tue": { "breakfast": "greek-yogurt-bowl", "lunch": "chicken-katsu-curry", "dinner": "moussaka" },
+        "wed": { "breakfast": "miso-oats", "lunch": "chicken-souvlaki-bowl", "dinner": "gyudon" },
+        "thu": { "breakfast": "tamago-kake-gohan", "lunch": "gozleme", "dinner": "buta-shogayaki" },
+        "fri": { "breakfast": "halloumi-tomato-toast", "lunch": "soba-noodle-salad", "dinner": "adana-kebab" },
+        "sat": { "breakfast": "simit-sandwich", "lunch": "chicken-teriyaki-bento", "dinner": "miso-salmon" },
+        "sun": { "breakfast": "onsen-tamago-rice", "lunch": "tabbouleh-chicken", "dinner": "yakitori" }
+      }
+    },
+    {
+      "week": 3,
+      "title": "Lighter & Veggie-Forward",
+      "days": {
+        "mon": { "breakfast": "greek-yogurt-bowl", "lunch": "lentil-kofte", "dinner": "imam-bayildi" },
+        "tue": { "breakfast": "miso-oats", "lunch": "fattoush-halloumi", "dinner": "sea-bass-lemon" },
+        "wed": { "breakfast": "menemen", "lunch": "soba-noodle-salad", "dinner": "saksuka" },
+        "thu": { "breakfast": "halloumi-tomato-toast", "lunch": "tabbouleh-chicken", "dinner": "yakitori" },
+        "fri": { "breakfast": "tamago-kake-gohan", "lunch": "gozleme", "dinner": "miso-salmon" },
+        "sat": { "breakfast": "simit-sandwich", "lunch": "tuna-onigirazu", "dinner": "chicken-shawarma" },
+        "sun": { "breakfast": "onsen-tamago-rice", "lunch": "chicken-souvlaki-bowl", "dinner": "imam-bayildi" }
+      }
+    },
+    {
+      "week": 4,
+      "title": "Mixed Bag",
+      "days": {
+        "mon": { "breakfast": "menemen", "lunch": "salmon-donburi", "dinner": "adana-kebab" },
+        "tue": { "breakfast": "greek-yogurt-bowl", "lunch": "chicken-katsu-curry", "dinner": "sea-bass-lemon" },
+        "wed": { "breakfast": "tamago-kake-gohan", "lunch": "fattoush-halloumi", "dinner": "gyudon" },
+        "thu": { "breakfast": "halloumi-tomato-toast", "lunch": "lentil-kofte", "dinner": "moussaka" },
+        "fri": { "breakfast": "miso-oats", "lunch": "chicken-teriyaki-bento", "dinner": "saksuka" },
+        "sat": { "breakfast": "simit-sandwich", "lunch": "soba-noodle-salad", "dinner": "tonkatsu" },
+        "sun": { "breakfast": "onsen-tamago-rice", "lunch": "chicken-souvlaki-bowl", "dinner": "buta-shogayaki" }
+      }
+    }
+  ]
+}
